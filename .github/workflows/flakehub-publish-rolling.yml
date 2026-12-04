@@ -13,7 +13,7 @@ jobs:
       - uses: "actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1" # v7
         with:
           persist-credentials: false
-      - uses: "DeterminateSystems/determinate-nix-action@4b040423529d49b1a19ba918742e0aa9aa95031a" # v3
+      - uses: "DeterminateSystems/determinate-nix-action@dc616ff0f765e3d16f5719801515cdfbddd37cd2" # v3
       - uses: "DeterminateSystems/flakehub-push@75ba70a1cfa482468a799004d6f7f53033a2f3c8" # main
         with:
           name: "LowkeyLab/nix"
