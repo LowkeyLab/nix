@@ -30,7 +30,7 @@ jobs:
             experimental-features = nix-command flakes
 
       - name: Enable Magic Nix Cache
-        uses: DeterminateSystems/magic-nix-cache-action@d0ed438391ae44bce49f44797e2a0e71d8dcb232 # main
+        uses: DeterminateSystems/magic-nix-cache-action@3ce808c4616337d56ef5ce6c762be0aff8eeb5d9 # main
 
       - name: Run flake checks
         run: nix flake check
