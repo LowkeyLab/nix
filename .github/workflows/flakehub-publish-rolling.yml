@@ -14,7 +14,7 @@ jobs:
         with:
           persist-credentials: false
       - uses: "DeterminateSystems/determinate-nix-action@d807decd753207f0fad037e6bef17ded35c92b04" # v3
-      - uses: "DeterminateSystems/flakehub-push@1fd5909589b2b48bca039bec1b11817a7b2da226" # main
+      - uses: "DeterminateSystems/flakehub-push@377e1b7e37762a6593d452bbe39e9b9b144e950e" # main
         with:
           name: "LowkeyLab/nix"
           rolling: true
