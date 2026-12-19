@@ -2,11 +2,11 @@
   description = "Shared Nix-packaged CLI tools for Lowkey Lab";
 
   inputs = {
-    nixpkgs.url = "git+https://github.com/NixOS/nixpkgs?ref=nixos-unstable&rev=3ec636362e1816bc2f0888fa0fa2c69f1bc9e504";
+    nixpkgs.url = "git+https://github.com/NixOS/nixpkgs?ref=nixos-unstable&rev=23bf3288d87fd6d46b0f2ef6e7050b770839f5d6";
     blueprint.url = "github:numtide/blueprint?rev=2bf123541bd5024046f32299c9f8a6cc6bdd8a9f";
     blueprint.inputs.nixpkgs.follows = "nixpkgs";
     aspect-cli-src = {
-      url = "github:aspect-build/aspect-cli?rev=4123eb80825f26e4c6b8120022740f635343810f";
+      url = "github:aspect-build/aspect-cli?rev=92787dc56ec7f891939cd3b5e58a41a694c6937d";
       flake = false;
     };
   };
